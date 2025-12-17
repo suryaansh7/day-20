@@ -1,1 +1,1 @@
-# day-20
+this program aims at recreating the iconic snake game 
